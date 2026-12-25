@@ -2,20 +2,28 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Security fixes are delivered with new releases. Please use the
+[latest release](https://github.com/swiss/trustbroker.swiss/releases/latest) and check the
+[release notes](trustbroker-docs/ReleaseNotes.md) before you update.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Please do not report vulnerabilities in public issues, pull requests or discussions.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+trustbroker.swiss is maintained by the Federal Office of Information Technology, Systems and Telecommunication (BIT).
+Vulnerabilities in software of the Federal Administration are reported to the National Cyber Security Centre (NCSC):
+
+- [Report form](https://www.bacs.admin.ch/en/reporting-a-vulnerability)
+- [Rules for reporting and what to expect](https://www.bacs.admin.ch/en/framework-conditions-and-rules-cvd)
+
+Please include:
+
+- the affected version
+- the relevant part of the configuration, without secrets or personal data
+- the steps to reproduce the problem
+- the possible impact
+
+Please keep the details confidential until a fix is available or publication has been agreed.
+
+For questions that do not contain vulnerability details, write to
+[eiam-art-btb@bit.admin.ch](mailto:eiam-art-btb@bit.admin.ch).
