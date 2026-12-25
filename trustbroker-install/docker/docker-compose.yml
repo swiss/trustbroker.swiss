@@ -125,7 +125,7 @@ services:
 
   trustbroker:
     container_name: trustbroker
-    image: ghcr.io/trustbroker-swiss/trustbroker-application:latest
+    image: ghcr.io/swiss/trustbroker-application:latest
     user: "${UID}:${GID}"
     depends_on:
       - gitea
@@ -176,7 +176,7 @@ services:
 
   samlmock:
     container_name: samlmock
-    image: ghcr.io/trustbroker-swiss/trustbroker-samlmock:latest
+    image: ghcr.io/swiss/trustbroker-samlmock:latest
     depends_on:
       - gitea
     volumes:
