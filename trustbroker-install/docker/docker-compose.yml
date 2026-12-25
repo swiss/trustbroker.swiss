@@ -58,7 +58,7 @@ services:
 
   ldap1:
     container_name: ldap1
-    image: osixia/openldap:latest
+    image: osixia/openldap:1.5.0
     ports:
       - '1389:389'
       - '636:636'
@@ -83,7 +83,7 @@ services:
 
   ldap2:
     container_name: ldap2
-    image: osixia/openldap:latest
+    image: osixia/openldap:1.5.0
     ports:
       - '1390:389'
       - '637:636'
